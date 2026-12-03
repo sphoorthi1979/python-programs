@@ -1,5 +1,5 @@
 
-prices = list(map(int, input("Enter prices: ").split()))
+prices = list(map(int, input("Enter prices: ").split(",")))
 
 min_price = prices[0]
 max_profit = 0
@@ -14,3 +14,4 @@ for price in prices:
         max_profit = profit
 
 print("Maximum profit:", max_profit)
+

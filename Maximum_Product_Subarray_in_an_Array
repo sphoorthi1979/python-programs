@@ -1,0 +1,14 @@
+array = list(map(int, input().split(",")))
+
+maximum = array[0]
+
+for i in range(len(array)):
+    product = 1
+
+    for j in range(i, len(array)):
+        product = product * array[j]
+
+        if product > maximum:
+            maximum = product
+
+print(maximum)
